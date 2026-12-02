@@ -6,6 +6,7 @@ import { Showcase } from '../components/Showcase'
 import { Pricing } from '../components/Pricing'
 import { Faq, PERGUNTAS } from '../components/Faq'
 import { FinalCta } from '../components/FinalCta'
+import { StickyCta } from '../components/StickyCta'
 import { OndaDivisoria } from '../components/Scribbles'
 import { Seo } from '../components/Seo'
 import { PLANS } from '../config/plans'
@@ -30,13 +31,14 @@ export function Home() {
       <OndaDivisoria de="#0131CD" para="#ffffff" />
       <Marquee />
       <Steps />
-      <OndaDivisoria de="#ffffff" para="#0131CD" className="rotate-180" />
+      <Pricing />
+      <OndaDivisoria de="#f4f6ff" para="#0131CD" className="rotate-180" />
       <Features />
       <OndaDivisoria de="#0131CD" para="#ffffff" />
       <Showcase />
-      <Pricing />
       <Faq />
       <FinalCta />
+      <StickyCta />
     </>
   )
 }

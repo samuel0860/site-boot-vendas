@@ -6,6 +6,7 @@ import { TelegramMsg } from './TelegramMsg'
 import { Faiscas, SetaRabisco, Estrela } from './Scribbles'
 import { useLinks } from '../lib/useLinks'
 import { track } from '../lib/analytics'
+import { PLANS, formatPrice } from '../config/plans'
 
 const OFERTA: Oferta = {
   loja: 'Mercado Livre',
@@ -59,19 +60,19 @@ export function Hero() {
       <Estrela className="flutua absolute left-[6%] top-40 h-10 w-10" />
       <Estrela cor="#FF4FB6" className="flutua absolute right-[8%] top-32 h-7 w-7" />
 
-      <div className="relative mx-auto max-w-7xl">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.35fr_1fr]">
+        <div>
         <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/50 px-4 py-1.5 text-sm font-semibold">
           <span className="pulsa h-2.5 w-2.5 rounded-full bg-limao" /> Plano grátis para testar. Sem cartão.
         </p>
 
-        <h1 className="font-titulo text-[clamp(2rem,9vw,9rem)] font-extrabold uppercase leading-[.92] tracking-tight">
+        <h1 className="font-titulo text-[clamp(2rem,9vw,6.6rem)] lg:text-[min(4.6vw,4.6rem)] font-extrabold uppercase leading-[.92] tracking-tight mb-7">
           <span className="sr-only">Seu canal de ofertas posta sozinho, 24 horas por dia</span>
           <span aria-hidden="true" className="block">Seu canal</span>
           <span aria-hidden="true" className="block">de ofertas</span>
           <span aria-hidden="true" className="block text-limao"><Letras texto="posta sozinho" /></span>
         </h1>
 
-        <div className="mt-8 grid items-end gap-10 lg:grid-cols-[1.1fr_1fr]">
           <div className="max-w-xl">
             <p className="text-lg leading-relaxed text-white/90 sm:text-xl">
               O Achadinho Pro acha promoções na Shopee, Mercado Livre, Amazon e TikTok Shop, coloca o <strong>seu link de afiliado</strong> e publica
@@ -81,10 +82,21 @@ export function Hero() {
               <Button tamanho="lg" href={links.signup()} onClick={() => track('cta_gratis_click', { secao: 'hero' })}>Começar grátis</Button>
               <a href="#como-funciona" className="font-semibold underline decoration-limao decoration-4 underline-offset-8 hover:text-limao">Ver como funciona</a>
             </div>
+        <nav aria-label="Resumo dos planos" className="mt-8 flex flex-wrap items-center gap-3">
+          {PLANS.map((p) => (
+            <a
+              key={p.key}
+              href="#planos"
+              className={`rounded-full px-5 py-2.5 font-titulo text-sm font-bold transition hover:-translate-y-0.5 ${p.highlight ? 'bg-limao text-azul-noite' : 'vidro text-white hover:bg-white hover:text-azul'}`}
+            >
+              {p.name} <span className="opacity-80">· {formatPrice(p.price)}{p.price ? '/mês' : ''}</span>
+            </a>
+          ))}
+        </nav>
           </div>
-
+        </div>
           {/* cartões de vidro flutuando, como na referência */}
-          <div className="relative mx-auto mt-4 h-[31rem] w-full max-w-md sm:h-[34rem] lg:mt-0 lg:max-w-none">
+          <div className="relative mx-auto mt-4 h-[31rem] w-full max-w-md sm:h-[34rem] lg:mt-0 lg:h-[36rem] lg:max-w-lg">
             <SetaRabisco className="absolute -left-2 top-6 hidden h-24 w-28 sm:block" />
             <div className="absolute left-0 top-0 w-[15.5rem] sm:left-4 sm:w-64" style={par(-16)}>
               <div className="flutua" style={{ ['--r' as string]: '-5deg', ['--t' as string]: '8s' }}>
@@ -111,7 +123,6 @@ export function Hero() {
               <svg viewBox="0 0 48 48" className="h-10 w-10" aria-hidden="true" fill="none"><path d="M8 36 C 14 10, 30 40, 40 12 M40 12 L 28 14 M40 12 L 38 24" stroke="#000b33" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </a>
           </div>
-        </div>
       </div>
     </section>
   )
