@@ -61,12 +61,12 @@ export function Hero() {
       <Estrela cor="#FF4FB6" className="flutua absolute right-[8%] top-32 h-7 w-7" />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.35fr_1fr]">
-        <div>
+        <div className="min-w-0 [container-type:inline-size]">
         <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/50 px-4 py-1.5 text-sm font-semibold">
           <span className="pulsa h-2.5 w-2.5 rounded-full bg-limao" /> Plano grátis para testar. Sem cartão.
         </p>
 
-        <h1 className="font-titulo text-[clamp(2rem,9vw,6.6rem)] lg:text-[min(4.6vw,4.6rem)] font-extrabold uppercase leading-[.92] tracking-tight mb-7">
+        <h1 className="font-titulo whitespace-nowrap text-[min(9.3cqw,6.6rem)] font-extrabold uppercase leading-[.92] tracking-tight mb-7">
           <span className="sr-only">Seu canal de ofertas posta sozinho, 24 horas por dia</span>
           <span aria-hidden="true" className="block">Seu canal</span>
           <span aria-hidden="true" className="block">de ofertas</span>
