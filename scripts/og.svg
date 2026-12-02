@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0131CD"/>
+<g stroke="#fff" stroke-opacity=".08">
+<path d="M0 44H1200M0 132H1200M0 220H1200M0 308H1200M0 396H1200M0 484H1200M0 572H1200M44 0V630M132 0V630M220 0V630M308 0V630M396 0V630M484 0V630M572 0V630M660 0V630M748 0V630M836 0V630M924 0V630M1012 0V630M1100 0V630"/></g>
+<circle cx="1020" cy="120" r="170" fill="#FF4FB6" fill-opacity=".35"/>
+<circle cx="120" cy="560" r="150" fill="#B9FC01" fill-opacity=".25"/>
+<g transform="translate(70 60)"><rect width="64" height="64" rx="15" fill="#B9FC01"/><circle cx="32" cy="32" r="9" fill="#0131CD"/></g>
+<text x="150" y="105" font-family="Sora,Arial,sans-serif" font-weight="800" font-size="40" fill="#fff">Achadinho <tspan fill="#B9FC01">Pro</tspan></text>
+<text x="70" y="270" font-family="Sora,Arial,sans-serif" font-weight="800" font-size="104" fill="#fff">SEU CANAL</text>
+<text x="70" y="378" font-family="Sora,Arial,sans-serif" font-weight="800" font-size="104" fill="#fff">DE OFERTAS</text>
+<text x="70" y="486" font-family="Sora,Arial,sans-serif" font-weight="800" font-size="104" fill="#B9FC01">POSTA SOZINHO</text>
+<rect x="70" y="520" width="420" height="64" rx="32" fill="#B9FC01"/>
+<text x="280" y="562" text-anchor="middle" font-family="Sora,Arial,sans-serif" font-weight="800" font-size="28" fill="#000B33">Comece grátis, sem cartão</text>
+</svg>

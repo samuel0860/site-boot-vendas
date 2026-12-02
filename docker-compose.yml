@@ -1,0 +1,13 @@
+services:
+  site-vendas:
+    build:
+      context: .
+      args:
+        VITE_PANEL_URL: ${VITE_PANEL_URL:-https://bot.raizdev.com.br}
+        VITE_SITE_URL: ${VITE_SITE_URL:-https://TODO-dominio-do-site.com.br}
+        VITE_GA4_ID: ${VITE_GA4_ID:-}
+        VITE_META_PIXEL_ID: ${VITE_META_PIXEL_ID:-}
+    container_name: site-vendas
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:80"   # só local: o Caddy faz o HTTPS na frente

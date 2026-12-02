@@ -1,0 +1,16 @@
+export function Logo({ escuro = false }: { escuro?: boolean }) {
+  return (
+    <span className="inline-flex items-center gap-2 whitespace-nowrap font-titulo text-base sm:text-xl font-extrabold tracking-tight">
+      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="15" fill={escuro ? '#0131CD' : '#B9FC01'} />
+        <g transform="translate(9 9) scale(1.9167)">
+          <g transform="rotate(45 12 12) translate(12 12.6) scale(.9) translate(-12 -12)">
+            <path fill={escuro ? '#B9FC01' : '#0131CD'} fillRule="evenodd" d="M12 2.6c.5 0 .98.2 1.33.55l5.6 5.6c.35.35.55.83.55 1.33V19a2.5 2.5 0 0 1-2.5 2.5H7.02a2.5 2.5 0 0 1-2.5-2.5v-8.92c0-.5.2-.98.55-1.33l5.6-5.6C11.02 2.8 11.5 2.6 12 2.6zM13.7 8.7a1.7 1.7 0 1 0-3.4 0 1.7 1.7 0 1 0 3.4 0z" />
+          </g>
+          <path fill={escuro ? '#0131CD' : '#fff'} d="M2.8 .9c.32 2.2.98 2.86 3.18 3.18-2.2.32-2.86.98-3.18 3.18-.32-2.2-.98-2.86-3.18-3.18 2.2-.32 2.86-.98 3.18-3.18z" />
+        </g>
+      </svg>
+      <span>Achadinho <span className={escuro ? 'text-azul' : 'text-limao'}>Pro</span></span>
+    </span>
+  )
+}
