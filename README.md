@@ -12,3 +12,4 @@ npm run lint && npm run typecheck && npm test
 - Planos e preços: `src/config/plans.ts` (espelham o backend).
 - Dados da empresa/suporte: `src/config/site.ts` (valores `TODO` são exemplos).
 - Cores: `src/styles/globals.css` (tokens). Publicação: veja `PUBLICAR.md`.
+# site-boot-vendas
